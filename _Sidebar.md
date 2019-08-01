@@ -4,7 +4,7 @@
   * [La pièce](https://github.com/LeRoiDesKiwis/KillThePlayer/wiki/La-pi%C3%A8ce)
   * [Le joueur](https://github.com/LeRoiDesKiwis/KillThePlayer/wiki/Le-joueur)
   * [Les ennemis](https://github.com/LeRoiDesKiwis/KillThePlayer/wiki/Les-ennemis)
-  * [Objet spécial](https://github.com/LeRoiDesKiwis/KillThePlayer/wiki/Objet-sp%C3%A9cial)
+  * [Les objets spéciaux](https://github.com/LeRoiDesKiwis/KillThePlayer/wiki/Objet-sp%C3%A9cial)
 
 * Les objets spéciaux
   * [clear map](https://github.com/LeRoiDesKiwis/KillThePlayer/wiki/Objet-clear-map)
