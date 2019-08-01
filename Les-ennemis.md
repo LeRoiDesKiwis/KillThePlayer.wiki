@@ -1,7 +1,7 @@
-# Quand apparaît t-il ?
+# Quand apparaît-il ?
 Chaque tour, de 1 à 2 ennemis peuvent apparaître. Ne vous faites surtout pas encercler par ceux ci, sinon vous risquez de mourir.
 
-# Comment apparaît t-il ?
+# Comment apparaît-il ?
 Chaque apparition, un ennemi aléatoire est sélectionné, et le nouvelle ennemi apparaît à côté de ce dernier.
 
 # Comment les tuer ?
