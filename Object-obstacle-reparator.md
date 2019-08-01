@@ -1,5 +1,5 @@
 # Rareté
-peu commun
+Peu commun
 
 # Effet
 Restaure un obstacle aléatoirement qui a précédemment été un objet spécial
