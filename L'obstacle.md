@@ -13,3 +13,6 @@ Quand un objet est transformé est entouré par des ennemis, il a une petite cha
 
 ## Est-t-il possible de le retransformer ?
 Oui, avec l'objet "reparator" (qui n'apparaît que s'il y a au moins un objet transformé sur la carte)
+
+# A quoi ressemblent-ils
+Leurs texture par defaut est : <img src="https://github.com/LeRoiDesKiwis/KillThePlayer/blob/master/textures/obstacle.png" width="32">
