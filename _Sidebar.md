@@ -13,3 +13,4 @@
   * [open path](https://github.com/LeRoiDesKiwis/KillThePlayer/wiki/Objet-open-path)
   * [player invincible](https://github.com/LeRoiDesKiwis/KillThePlayer/wiki/Objet-player-invincible)
   * [special trigger](https://github.com/LeRoiDesKiwis/KillThePlayer/wiki/Objet-special-trigger)
+  * [respawn](https://github.com/LeRoiDesKiwis/KillThePlayer/wiki/respawn)
